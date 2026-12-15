@@ -11,5 +11,6 @@ ListLines, Off
 SetBatchLines, -1
 Process, Priority, , High
 
-^#PgUp::SoundSet, +5
-^#PgDn::SoundSet, -5
+#!Home::SoundSet, 0
+#!PgUp::SoundSet, +2
+#!PgDn::SoundSet, -2
