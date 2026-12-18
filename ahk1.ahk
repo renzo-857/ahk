@@ -12,5 +12,5 @@ SetBatchLines, -1
 Process, Priority, , High
 
 #!Home::SoundSet, 0
-#!PgUp::SoundSet, +2
-#!PgDn::SoundSet, -2
+#!PgDn::SoundSet, +2
+#!PgUp::SoundSet, -2
